@@ -1,0 +1,132 @@
+header {
+    background-color: rgb(20, 7, 94);
+    color: white;
+    text-align: center;
+    margin: -8px;
+    padding: 6px;
+    font-size: 16px
+}
+body {
+    background-image: url("Images/landscape.jpg");
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-attachment: fixed;
+}
+footer {
+    background-color: rgb(20, 7, 94);
+    color: white;
+    text-align: center;
+    margin: -8px;
+    padding: 6px
+}
+nav {
+    background-color: aliceblue;
+    margin: -8px;
+    padding: 10px 20px;
+    text-align: center;
+}
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+}
+.navbar a {
+    color: rgb(20, 7, 94);
+    padding: 8px 8px;
+    background-color: aliceblue;
+    margin: 6px;
+    border-radius: 5px;
+    text-decoration:none;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+}
+.navbar a:hover {
+    background-color: rgb(205, 225, 243);
+    cursor: url("Images/icons8-camera-20.png"), auto;
+    transform: scale(1.05);
+  }
+
+.textbox {
+    background-color: aliceblue;
+    margin: 20px;
+    padding: 2px 18px;
+    color: rgb(20, 7, 94);
+    margin-bottom: 37px
+}
+.photo-types li {
+    margin-bottom: 8px;
+}
+.vfont {
+  font-family: "Viaoda Libre", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+h2 {
+    font-size: 18px;
+}
+html, body {
+  height: 100%; 
+  margin: 0; 
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; 
+}
+
+.content-row {
+  display: flex;
+  align-items: flex-start; 
+  gap: 20px; 
+}
+.about {
+  display: flex;
+  align-items: flex-start; 
+  gap: 20px;
+}
+
+.text {
+  flex: 1; 
+  line-height: 30px;
+}
+.text2 {
+    flex: 1;
+    line-height: 30px
+}
+.table {
+  flex: 1; 
+}
+.table2 {
+    flex: 1;
+    line-height: 30px
+}
+
+.pop {
+    font-size: 20px;
+
+}
+
+.viafont {
+  font-family: "Viaoda Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rozfont {
+  font-family: "Rozha One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.tiro {
+  font-family: "Tiro Kannada", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+table, th, td {
+  border: 2px solid rgb(20, 7, 94); 
+  border-collapse: collapse; 
+}
+th, td {
+    padding: 8px
+}
